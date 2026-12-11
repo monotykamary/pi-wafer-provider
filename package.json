@@ -1,6 +1,6 @@
 {
   "name": "pi-wafer-provider",
-  "version": "1.1.59",
+  "version": "1.1.60",
   "description": "Wafer Serverless provider extension for pi - Access Qwen3.5-397B-A17B, GLM-5.1, Kimi K2.6, and DeepSeek-V4 through the Wafer Serverless API",
   "type": "module",
   "main": "index.ts",
@@ -35,7 +35,7 @@
     "brace-expansion": "5.0.12"
   },
   "devDependencies": {
-    "@earendil-works/pi-coding-agent": "1.5.0",
+    "@earendil-works/pi-coding-agent": "1.9.1",
     "@types/node": "^25.9.1",
     "typescript": "6.0.3",
     "vitest": "4.1.7"
