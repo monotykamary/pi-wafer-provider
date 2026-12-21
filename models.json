@@ -121,7 +121,8 @@
     "name": "DeepSeek-V4.1-Flash-1214",
     "reasoning": true,
     "input": [
-      "text"
+      "text",
+      "image"
     ],
     "cost": {
       "input": 0.07,
