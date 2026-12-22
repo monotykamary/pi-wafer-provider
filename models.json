@@ -271,7 +271,7 @@
       "cacheRead": 0.18,
       "cacheWrite": 0
     },
-    "contextWindow": 770000,
+    "contextWindow": 1048576,
     "maxTokens": 1048576,
     "compat": {
       "maxTokensField": "max_completion_tokens",
@@ -295,7 +295,7 @@
       "cacheRead": 0.18,
       "cacheWrite": 0
     },
-    "contextWindow": 770000,
+    "contextWindow": 1048576,
     "maxTokens": 1048576,
     "compat": {
       "maxTokensField": "max_completion_tokens",
