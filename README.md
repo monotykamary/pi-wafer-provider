@@ -77,7 +77,6 @@ pi
 
 | Model | Type | Context | Max Output | Input Cost | Output Cost | Cached Input |
 |-------|------|---------|------------|------------|-------------|--------------|
-| DeepSeek-V4-Flash-0423 | Text | 1M | 1M | $0.12 | $0.17 | $0.02 |
 | DeepSeek-V4-Flash-0731-Fast | Text | 1M | 1M | $0.13 | $0.23 | $0.03 |
 | DeepSeek-V4-Pro | Text | 1M | 1M | $0.28 | $3.96 | $0.04 |
 | DeepSeek-V4.1-Flash | Text + Image | 1M | 1M | $0.19 | $0.65 | $0.01 |

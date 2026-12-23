@@ -1,28 +1,5 @@
 [
   {
-    "id": "DeepSeek-V4-Flash-0423",
-    "name": "DeepSeek-V4-Flash-0423",
-    "reasoning": true,
-    "input": [
-      "text"
-    ],
-    "cost": {
-      "input": 0.12,
-      "output": 0.17,
-      "cacheRead": 0.02,
-      "cacheWrite": 0
-    },
-    "contextWindow": 1048576,
-    "maxTokens": 1048576,
-    "compat": {
-      "maxTokensField": "max_completion_tokens",
-      "supportsDeveloperRole": false,
-      "supportsStore": false,
-      "supportsZdr": true,
-      "supportsReasoningEffort": true
-    }
-  },
-  {
     "id": "DeepSeek-V4-Flash-0731-Fast",
     "name": "DeepSeek-V4-Flash-0731-Fast",
     "reasoning": true,
