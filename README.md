@@ -80,7 +80,7 @@ pi
 | DeepSeek-V4-Flash-0731-Fast | Text | 1M | 1M | $0.13 | $0.23 | $0.03 |
 | DeepSeek-V4-Pro | Text | 1M | 1M | $0.28 | $3.96 | $0.04 |
 | DeepSeek-V4.1-Flash | Text + Image | 1M | 1M | $0.19 | $0.65 | $0.01 |
-| DeepSeek-V4.1-Flash-1017 | Text + Image | 1M | 1M | $0.07 | $0.50 | $0.01 |
+| DeepSeek-V4.1-Flash-1017 | Text + Image | 1M | 1M | $0.07 | $0.38 | $0.01 |
 | DeepSeek-V4.1-Flash-1214 | Text + Image | 1M | 1M | $0.07 | $0.50 | $0.01 |
 | Ergo | Text | 1M | 1M | $1.00 | $3.00 | $0.03 |
 | GLM-5.2 | Text | 1M | 1M | $0.19 | $4.40 | $0.18 |
