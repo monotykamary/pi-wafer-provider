@@ -86,12 +86,12 @@ pi
 | GLM-5.2 | Text | 1M | 1M | $0.19 | $4.40 | $0.18 |
 | GLM-5.3 | Text | 1M | 1M | $0.18 | $1.40 | $0.18 |
 | GLM-5.3-Flash | Text + Image | 1M | 1M | $0.05 | $0.20 | $0.03 |
-| GLM-5.4 | Text | 262K | 262K | $1.20 | $4.00 | $0.22 |
+| GLM-5.4 | Text + Image | 1M | 262K | $1.20 | $4.00 | $0.22 |
 | Kimi-K3 | Text + Image | 1M | 16K | $0.19 | $15.00 | $0.18 |
 | Kimi-K3.1-Pro | Text + Image | 1M | 1M | $1.80 | $9.00 | $0.18 |
 | Kimi-K3.1-Pro (US) | Text + Image | 1M | 1M | $1.80 | $8.10 | $0.18 |
 | Qwen3.8-27B | Text + Image | 262K | 262K | $0.06 | $1.96 | $0.05 |
-| Qwen4 35B A3B | Text | 262K | 262K | $0.03 | $0.18 | — |
+| Qwen4 35B A3B | Text + Image | 262K | 262K | $0.03 | $0.18 | — |
 
 *Costs are per million tokens. Prices based on official provider pricing.*
 
